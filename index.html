@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio – جابر قماز و محمد رمضاني</title>
+<meta name="claude:search" content="Student portfolio of two mathematics students at the École Normale Supérieure of El Eulma, Algeria. It has an introduction page, a solved prompt-engineering lab (TP) and a page about two future project ideas: a math-learning app and a game. Graph-paper look with blue and teal colors.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f9fc;--ink:#14213d;--mute:#51607a;--card:#fff;--line:#d5deec;--a:#2b59c3;--b:#0f9d94;--grid:#e4eaf5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1830;--ink:#e8eefc;--mute:#9fb0d0;--card:#172344;--line:#2a3a64;--a:#7ea2ff;--b:#4fd1c5;--grid:#16223f}}
+:root[data-theme="dark"]{--bg:#0f1830;--ink:#e8eefc;--mute:#9fb0d0;--card:#172344;--line:#2a3a64;--a:#7ea2ff;--b:#4fd1c5;--grid:#16223f}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font-family:Cairo,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px}
+nav{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;padding:12px;background:var(--card);border-bottom:2px solid var(--a);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+nav a{color:var(--ink);text-decoration:none;padding:6px 16px;border-radius:8px;font-weight:600}
+nav a.on{background:var(--a);color:#fff}
+nav a:focus-visible{outline:3px solid var(--b)}
+main{max-width:860px;margin:0 auto;padding:24px 16px 60px}
+section{display:none}section.on{display:block}
+h1{font-size:clamp(1.7rem,5vw,2.6rem);margin:.3em 0;font-weight:800}
+h2{font-size:1.5rem;color:var(--a);border-bottom:2px solid var(--line);padding-bottom:4px;margin-top:2em}
+h3{font-size:1.1rem;margin:1.4em 0 .4em}
+.eq{font:italic 700 clamp(1.8rem,7vw,3.4rem)/1.2 Georgia,serif;color:var(--a);text-align:center;direction:ltr;margin:20px 0 6px}
+.sub{text-align:center;color:var(--mute);margin:0 0 24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:12px 0}
+.hero{text-align:center}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}
+.who .card{border-top:4px solid var(--b);margin:0}
+.who b{display:block;font-size:1.2rem}
+.en{direction:ltr;text-align:left;font-size:.97rem;line-height:1.65}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:center}
+th{background:var(--a);color:#fff}
+td:last-child,td:first-child{text-align:start}
+.y{color:var(--b);font-weight:700}.n{color:#d6455d;font-weight:700}
+pre{white-space:pre-wrap;background:var(--bg);border:1px dashed var(--a);border-radius:8px;padding:12px;direction:ltr;text-align:left;margin:8px 0;font:.9rem/1.6 ui-monospace,Consolas,monospace}
+.tag{display:inline-block;background:var(--b);color:#fff;border-radius:6px;padding:0 10px;font-size:.85rem;margin-inline-start:6px}
+.note{border-inline-start:4px solid var(--b);padding:4px 12px;color:var(--mute)}
+ul{padding-inline-start:22px}
+footer{text-align:center;color:var(--mute);font-size:.85rem;padding:20px}
+@media print{nav{display:none}section{display:block!important}}
+</style>
+</head>
+<body>
+<nav aria-label="التنقل">
+<a href="#home" data-p="home">الرئيسية</a>
+<a href="#tp" data-p="tp">حلول التطبيق (TP)</a>
+<a href="#projects" data-p="projects">مشروع التطبيق</a>
+<a href="#game" data-p="game">لعبتنا المستقلة</a>
+</nav>
+<main>
+
+<section id="home" class="hero">
+<div class="eq">e<sup>iπ</sup> + 1 = 0</div>
+<p class="sub">الرياضيات هي لغتنا… والتكنولوجيا هي أداتنا</p>
+<h1>ملف الإنجاز (Portfolio)</h1>
+<p>مقياس الإعلام الآلي (Informatique) – السنة الجامعية 2026/2027</p>
+<p style="color:var(--mute)">أداة الذكاء الاصطناعي المستعملة: Claude (Anthropic)</p>
+<div class="who">
+<div class="card"><b>جابر قماز</b>طالب رياضيات</div>
+<div class="card"><b>محمد رمضاني</b>طالب رياضيات</div>
+</div>
+<div class="card" style="margin-top:16px">
+المدرسة العليا للأساتذة مسعود زقار – العلمة<br>
+<span style="color:var(--mute)">École Normale Supérieure Messaoud Zeghar, El Eulma</span>
+</div>
+<h2>محتوى الملف</h2>
+<div class="card" style="text-align:start">
+<ul>
+<li><a href="#tp">الصفحة 2:</a> حلول التطبيق “Prompt Practice Lab” (هندسة الأوامر والتعامل مع الذكاء الاصطناعي).</li>
+<li><a href="#projects">الصفحة 3:</a> مشروعنا الأول: تطبيق لتبسيط الرياضيات.</li>
+<li><a href="#game">الصفحة 4:</a> مشروعنا الثاني: لعبة إلكترونية مستقلة وتقييم فرص أرباحها.</li>
+</ul>
+</div>
+</section>
+
+<section id="tp">
+<h1>حلول التطبيق: Prompt Practice Lab</h1>
+<p class="note">ملاحظة: التمرين 1 حلّه نظري. التمرينان 2 و3 يحتاجان تجربة حقيقية على أداة ذكاء اصطناعي، لذلك وضعنا الأمر الجاهز ومربعات لتسجيل نتائج تجربتنا.</p>
+
+<h2>التمرين 1 – اكتشاف الأمر الضعيف</h2>
+<h3>أ) جدول العناصر</h3>
+<div class="card scroll"><table class="en">
+<tr><th>Prompt</th><th>Role</th><th>Context</th><th>Task</th><th>Constraints</th><th>Format</th><th>Main weakness</th></tr>
+<tr><td>1</td><td class="n">✘</td><td class="n">✘</td><td class="y">✔</td><td class="n">✘</td><td class="n">✘</td><td>Too vague: no angle, reader, length or structure.</td></tr>
+<tr><td>2</td><td class="y">✔</td><td class="n">✘</td><td class="y">✔</td><td class="n">✘</td><td class="n">✘</td><td>No reader or purpose; “short” has no number; no structure.</td></tr>
+<tr><td>3</td><td class="y">✔</td><td class="n">✘</td><td class="y">✔</td><td class="n">✘</td><td class="n">✘</td><td>Contradictions; “expert” is vague; the report is not provided.</td></tr>
+</table></div>
+<h3>ب) التناقضات في Prompt 3</h3>
+<div class="card scroll"><table class="en">
+<tr><th>Contradiction</th><th>How I fix it</th></tr>
+<tr><td>1. “very detailed but extremely short”</td><td>Choose a number: “a summary of at most 100 words covering the 3 main findings”.</td></tr>
+<tr><td>2. “formal and funny”</td><td>Keep one tone: “use a formal tone, no jokes”.</td></tr>
+</table></div>
+<h3>ج) إعادة كتابة Prompt 1</h3>
+<pre>Act as an experienced management coach (role). I am a first-year student preparing a short class presentation, and my classmates have never studied leadership (context). Explain what makes a good leader (task). Use at most 150 words and simple language, with no jargon (constraints). Give a title, then exactly 3 bullet points, then one example sentence from student life (format). If you are not sure about a fact, say so instead of inventing it.</pre>
+
+<h2>التمرين 2 – كتابة الأمر واختباره</h2>
+<h3>الخطوة أ) الأمر الكامل</h3>
+<div class="card"><span class="en"><b>ROLE:</b> a friendly university tutor.<br><b>READER:</b> first-year students who revise for an exam.<br><b>TASK:</b> turn the text into a one-page revision sheet.<br><b>RULES:</b> 150 words or fewer; exactly 5 key points; exactly 2 self-test questions; friendly tone; use only information from the text.<br><b>OUTPUT FORMAT:</b> (1) Title, (2) 5 key points, (3) Key term with its definition, (4) 2 self-test questions.<br><b>IF INFORMATION IS MISSING:</b> if the text is too short, answer only “The text is too short to make a revision sheet.” Do not invent anything.</span></div>
+<p>الأمر الكامل الجاهز للنسخ:</p>
+<pre>Act as a friendly university tutor. Your reader is a first-year student who is revising for an exam. Turn the text between ### markers into a one-page revision sheet.
+Rules: 150 words or fewer; friendly tone; use only information from the text.
+Format, in this order: 1) a title; 2) exactly 5 key points; 3) one key term with its definition; 4) exactly 2 self-test questions.
+If the text is too short to do this, reply only: "The text is too short to make a revision sheet." Do not invent information.
+###
+[paste Material A here]
+###</pre>
+<h3>الخطوة ب) و ج) التجربة</h3>
+<div class="card">
+<p>ما يجب التحقق منه في إجابة الذكاء الاصطناعي: ≤ 150 كلمة، 5 نقاط بالضبط، مصطلح واحد مع تعريفه، سؤالان بالضبط، لا شيء خارج النص.</p>
+<p>اختبار النص القصير <span dir="ltr">“The library is open.”</span>: النتيجة الصحيحة المنتظرة هي رفض الذكاء الاصطناعي بجملة “The text is too short…” دون اختلاق شيء.</p>
+<p><b>الأداة المستعملة:</b> Claude.</p>
+<p>ورقة المراجعة الناتجة عن الأمر أعلاه:</p>
+<div class="en"><b>Sleep and Learning: Revision Sheet</b><br>1. While you sleep, the brain replays and strengthens what you studied.<br>2. Students who sleep after studying usually remember more the next day.<br>3. A tired student focuses less, makes more mistakes and learns more slowly.<br>4. Staying up all night before an exam is not efficient.<br>5. Better plan: spaced practice over several days, then normal sleep before the test.<br><b>Key term:</b> Consolidation: the process by which the brain strengthens memories during sleep.<br><b>Self-test:</b> (1) Why does sleeping after studying help memory? (2) What is spaced practice?</div>
+<p>التحقق: ≤ 150 كلمة ✔، 5 نقاط بالضبط ✔، مصطلح واحد مع تعريفه ✔، سؤالان بالضبط ✔، كل المعلومات من النص ✔.</p>
+<p class="note">الخطوة ج: جرّبوا النص القصير في محادثة جديدة وسجلوا النتيجة التي تظهر لكم.</p>
+</div>
+
+<h2>التمرين 3 – بطاقة الأمر القابلة لإعادة الاستعمال</h2>
+<div class="card en">
+<b>Title:</b> Article summary card<br>
+<b>Purpose:</b> Summarise an article for revision in a fixed format.<br>
+<b>Inputs:</b> [ARTICLE_TEXT], [NUMBER_OF_POINTS], [MAX_WORDS]<br>
+<b>Prompt:</b>
+<pre>Act as a clear and patient university tutor writing for a student who is revising. Summarise the text between ### markers in exactly [NUMBER_OF_POINTS] bullet points, with at most [MAX_WORDS] words in total. Start with a one-line title. Use only the text. If an input is missing, write [MISSING] instead of inventing it.
+###
+[ARTICLE_TEXT]
+###</pre>
+<b>Good answer:</b> (1) title present; (2) exactly [NUMBER_OF_POINTS] bullets; (3) within [MAX_WORDS] words and nothing invented.<br>
+<b>Warning:</b> The AI can still miss an important idea, so compare with the original text.
+</div>
+<h3>اختبار البطاقة</h3>
+<div class="card en"><b>Normal input:</b> [ARTICLE_TEXT] = Material A, [NUMBER_OF_POINTS] = 3, [MAX_WORDS] = 60.<br><b>Result:</b><br>Why Sleep Helps You Learn<br>• Sleep strengthens the memories formed during the day (consolidation).<br>• Sleeping after studying improves next-day recall and attention.<br>• Spaced practice plus normal sleep beats all-night cramming.<br><b>Passed my 3 checks:</b> ✔ title, ✔ exactly 3 bullets, ✔ under 60 words, nothing invented.</div>
+<p class="note">الاختبار الثاني (مدخل ناقص، مثلاً حذف [MAX_WORDS]) نفذوه بأنفسكم في محادثة جديدة وسجلوا النتيجة.</p>
+</section>
+
+<section id="projects">
+<h1>مشروعنا الأول: تطبيق الرياضيات</h1>
+
+<h2>1) تطبيق لتبسيط الرياضيات <span class="tag">هاتف + حاسوب</span></h2>
+<div class="card">
+<p>تطبيق متكامل يشرح الرياضيات للطلبة خطوة بخطوة، بتمارين وتصحيح وتتبع للتقدم.</p>
+<p><b>هل يمكن أن ينجح؟</b> نعم، لكن بشرط التميّز، لأن السوق فيه منافسون كبار مثل Photomath وSymbolab وGeoGebra وKhan Academy.</p>
+<ul>
+<li><b>نقاط القوة:</b> نحن طلبة رياضيات ونعرف أين يتعثر الطالب، وإمكانية الشرح بالعربية وبالدارجة، والتركيز على برنامج التعليم الجزائري (المتوسط، الثانوي، الباكالوريا).</li>
+<li><b>دور الذكاء الاصطناعي:</b> يسرّع كتابة الكود وتوليد الشروحات والتمارين، لكنه قد يخطئ في الحسابات، لذلك نتحقق من النتائج بمكتبات حساب رمزي مثل SymPy ونراجعها بأنفسنا.</li>
+<li><b>المخاطر:</b> المنافسة، وتكلفة الخوادم وواجهات الذكاء الاصطناعي، وضرورة صيانة التطبيق باستمرار.</li>
+<li><b>طريق الربح:</b> نسخة مجانية مع اشتراك للميزات المتقدمة، أو عقود مع مدارس ومراكز دروس.</li>
+</ul>
+</div>
+
+<p class="note">مشروعنا الثاني (اللعبة) مشروع مستقل تماماً: <a href="#game">انتقلوا إلى صفحته</a>.</p>
+
+<h2>خطة مقترحة</h2>
+<div class="card">
+<ul>
+<li>الشهر 1: اختيار مستوى واحد (مثلاً الباكالوريا) وفصل واحد (مثلاً المتتاليات)، ونموذج أولي بسيط.</li>
+<li>الأشهر 2–3: تجربة التطبيق مع 20 إلى 30 طالباً وجمع آرائهم.</li>
+<li>بعدها: التوسع حسب النتائج وآراء الطلبة.</li>
+</ul>
+<p class="note">الخلاصة: النجاح ممكن بالتخصص والتجربة المبكرة، لا بالفكرة وحدها، والذكاء الاصطناعي مساعد قوي لكنه لا يعوّض المراجعة والجهد.</p>
+</div>
+</section>
+
+<section id="game">
+<h1>مشروعنا الثاني: لعبة إلكترونية مستقلة</h1>
+<div class="card"><p>لعبة بسيطة للهاتف، منفصلة تماماً عن تطبيق الرياضيات، هدفها الترفيه والربح. نستعين بالذكاء الاصطناعي في البرمجة والأفكار والنصوص.</p></div>
+<h2>هل يمكن أن تحقق أرباحاً؟</h2>
+<div class="card"><p>ممكن لكن غير مضمون. أغلب الألعاب المستقلة تحقق أرباحاً قليلة، والنجاح يحتاج لعبة ممتعة فعلاً وتسويقاً جيداً وصبراً. لذلك ننظر إليها كتجربة صغيرة قابلة للتوسع، لا كدخل مؤكد.</p></div>
+<h2>كيف يساعد الذكاء الاصطناعي؟</h2>
+<div class="card"><ul>
+<li>اقتراح أفكار اللعبة والمراحل وتوازن الصعوبة.</li>
+<li>كتابة وتصحيح الكود، مع محرك مجاني مثل Godot.</li>
+<li>كتابة النصوص والحوارات ووصف المتجر.</li>
+<li>أفكار للرسوم والأصوات، لكن الجودة تحتاج مراجعة بشرية، ويجب التأكد من شروط حقوق الاستعمال.</li>
+</ul></div>
+<h2>الخطوات</h2>
+<div class="card"><ul>
+<li>الشهر 1: اختيار فكرة صغيرة جداً (لعبة ألغاز أو ألعاب خفيفة)، وإنجاز نموذج أولي.</li>
+<li>الشهران 2–3: إكمال مراحل قليلة وتجربتها مع 20 إلى 30 لاعباً وتحسينها.</li>
+<li>بعدها: النشر على Google Play مع تسويق بمقاطع قصيرة على مواقع التواصل.</li>
+</ul></div>
+<h2>طرق الربح</h2>
+<div class="card"><ul>
+<li>إعلانات المكافأة (مشاهدة إعلان مقابل ميزة).</li>
+<li>مشتريات داخل اللعبة، أو نسخة بسعر منخفض.</li>
+</ul></div>
+<h2>المخاطر</h2>
+<div class="card"><ul>
+<li>منافسة كبيرة وصعوبة جذب اللاعبين دون تسويق.</li>
+<li>تحتاج طريقة قبض مناسبة داخل الجزائر، وهذا يجب التحقق منه مسبقاً.</li>
+<li>قد تتأخر الأرباح أو لا تأتي أصلاً، فنبدأ بميزانية قليلة.</li>
+</ul>
+<p class="note">الخلاصة: الفرصة موجودة إذا بدأنا صغيراً وجرّبنا بسرعة، والذكاء الاصطناعي يسرّع العمل لكنه لا يضمن الربح.</p></div>
+</section>
+
+</main>
+<footer>جابر قماز · محمد رمضاني — ENS العلمة — 2026/2027</footer>
+<script>
+(function(){
+var pages=['home','tp','projects','game'];
+function show(){
+var h=(location.hash||'').replace('#','');
+if(pages.indexOf(h)<0)h='home';
+pages.forEach(function(p){
+document.getElementById(p).classList.toggle('on',p===h);
+});
+document.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.dataset.p===h);});
+window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',show);
+show();
+})();
+</script>
+</body>
+</html>
